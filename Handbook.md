@@ -243,9 +243,9 @@
       * [Path mapping]()
       * [Virtual Directories with rootDirs]()
   * [Tracing module resolution]()
-          * [Things to look out for]()
+      * [Things to look out for]()
   * [Using --noResolve]()
-          * [app.ts]()
+      * [app.ts]()
   * [Common Questions]()
       * [Why does a module in the exclude list still get picked up by the compiler?]()
 
